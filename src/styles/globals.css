@@ -1,0 +1,125 @@
+:root {
+  /* LEO Weddings Core Palette */
+  --bridal-pearl: #FAF8F5;
+  --porcelain-white: #FFFEFC;
+  --pure-white: #FFFFFF;
+  --deep-aubergine: #392C3E;
+  --midnight-plum: #241C2A;
+  --signature-dusty-rose: #B98591;
+  --deep-rose: #875363;
+  --rosewater: #F1E0E3;
+  --french-lavender: #C7B9D6;
+  --pale-lavender: #EEE8F4;
+  --deep-lavender: #6C557F;
+  --champagne-silk: #D8C3A1;
+  --antique-champagne: #917447;
+  --botanical-sage: #A4AD96;
+  --pale-sage: #E5EADF;
+  --deep-botanical-green: #52614B;
+  --blush-peach: #EBCFC1;
+  --terracotta-rose: #AF7464;
+  --warm-sand: #EBE1D4;
+  --editorial-charcoal: #302C31;
+  --muted-mauve: #706771;
+  --pearl-border: #DED6DA;
+  --dark-plum-border: #504153;
+
+  /* Typography */
+  --font-display: 'Bodoni Moda', Georgia, serif;
+  --font-body: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: 'Pinyon Script', cursive;
+  --font-tamil-serif: 'Noto Serif Tamil', serif;
+  --font-tamil-sans: 'Noto Sans Tamil', sans-serif;
+
+  /* Layout */
+  --max-page-width: 1920px;
+  --container-width: 1400px;
+
+  /* Independent Developer Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  color: var(--editorial-charcoal);
+  background-color: var(--bridal-pearl);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bridal-pearl);
+  color: var(--editorial-charcoal);
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.9rem + 0.18vw, 1.0625rem);
+  line-height: 1.7;
+  overflow-x: clip;
+}
+
+.leo-page-shell {
+  max-width: var(--max-page-width);
+  margin-inline: auto;
+  background-color: var(--bridal-pearl);
+}
+
+.leo-container {
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+@media (min-width: 640px) {
+  .leo-container {
+    padding-inline: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .leo-container {
+    padding-inline: 64px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .leo-container {
+    padding-inline: 80px;
+  }
+}
+
+.leo-section {
+  padding-block: clamp(68px, 7vw, 132px);
+  scroll-margin-top: 88px;
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid var(--deep-rose);
+  outline-offset: 3px;
+}
+
+/* Skip link */
+.skip-to-content {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 100;
+  background-color: var(--deep-aubergine);
+  color: var(--bridal-pearl);
+  padding: 12px 20px;
+  font-weight: 700;
+  font-size: 0.875rem;
+  border-radius: 4px;
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+}

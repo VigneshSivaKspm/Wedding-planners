@@ -1,0 +1,20 @@
+.leo-botanical-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.leo-botanical-divider::before,
+.leo-botanical-divider::after {
+  content: '';
+  flex: 1;
+  max-width: 140px;
+  height: 1px;
+  background-color: var(--champagne-silk);
+}
+
+.leo-corner-ornament {
+  pointer-events: none;
+  user-select: none;
+}

@@ -1,0 +1,71 @@
+export const FLORAL_STYLES = [
+  {
+    id: 'classic-white',
+    name: 'Classic White Florals',
+    paletteHint: 'Ivory, Alabaster & Soft Eucalyptus',
+    image: '/assets/images/floral/white-bridal-bouquet-roses.jpeg',
+    imageAlt: 'Classic white bridal rose bouquet wrapped with green palm accents',
+  },
+  {
+    id: 'romantic-pink',
+    name: 'Romantic Pink Florals',
+    paletteHint: 'Blush Rose, Peony Pink & Champagne',
+    image: '/assets/images/reception/outdoor-indian-reception.jpeg',
+    imageAlt: 'Romantic pink floral table centrepieces in an airy outdoor reception',
+  },
+  {
+    id: 'jasmine-inspired',
+    name: 'Jasmine-Inspired Styling',
+    paletteHint: 'Malligai White, Temple Brass & Leaf Green',
+    image: '/assets/images/floral/bride-babys-breath-bouquet.jpeg',
+    imageAlt: 'Delicate white floral clusters evoking fragrant jasmine styling',
+  },
+  {
+    id: 'tropical-botanical',
+    name: 'Tropical Botanical',
+    paletteHint: 'Palm Fronds, White Orchids & Warm Sand',
+    image: '/assets/images/floral/bride-greenery-bouquet-rings.jpeg',
+    imageAlt: 'Crisp green botanical stems paired with white blooms',
+  },
+  {
+    id: 'soft-lavender',
+    name: 'Soft Lavender Florals',
+    paletteHint: 'French Lavender, Lilac & Silver Sage',
+    image: '/assets/images/reception/candlelit-reception-table.jpeg',
+    imageAlt: 'Lavender floral table arrangement bathed in candlelight',
+  },
+  {
+    id: 'marigold-inspired',
+    name: 'Marigold-Inspired Styling',
+    paletteHint: 'Saffron Marigold, Crimson Rose & Amber',
+    image: '/assets/images/floral/marigolds-roses-arrangement.jpeg',
+    imageAlt: 'Radiant golden marigold and crimson rose floral tapestry',
+  },
+  {
+    id: 'natural-greenery',
+    name: 'Natural Greenery',
+    paletteHint: 'Olive, Eucalyptus, Ruscus & Ivory Buds',
+    image: '/assets/images/garden/outdoor-garden-wedding-arch.jpeg',
+    imageAlt: 'Organic greenery garlands cascading down an ivory garden arch',
+  },
+  {
+    id: 'minimal-floral',
+    name: 'Minimal Floral Details',
+    paletteHint: 'Sculptural Single-Stem & Clean Stoneware',
+    image: '/assets/images/decor/wedding-aisle-floral.jpeg',
+    imageAlt: 'Restrained white rose aisle clusters accented with ivory satin ribbons',
+  },
+];
+
+export const FLORAL_INGREDIENT_LIBRARY = [
+  { name: 'Roses', note: 'Garden, spray and classic long-stem varieties in ivory, blush and garnet.' },
+  { name: 'Jasmine', note: 'Iconic malligai strings and fragrant ceremonial garlands.' },
+  { name: 'Marigold', note: 'Vibrant saffron and golden blooms for haldi and courtyard arches.' },
+  { name: 'Orchids', note: 'Sculptural cascading white and lavender blooms for modern stages.' },
+  { name: 'Hydrangea-inspired arrangements', note: 'Lush cloud-like clusters for grand table vessels and aisles.' },
+  { name: 'Peony-inspired arrangements', note: 'Soft layered petals suited to romantic pastel bridal palettes.' },
+  { name: 'Lotus-inspired decorative concepts', note: 'Graceful traditional floral silhouettes for heritage rituals.' },
+  { name: 'Natural foliage', note: 'Eucalyptus, olive, fern and palm fronds framing organic structures.' },
+  { name: "Baby's breath-inspired florals", note: 'Airy cloud installations and ethereal ceremony backdrops.' },
+  { name: 'Mixed seasonal flower concepts', note: 'Thoughtfully paired local seasonal stems subject to availability.' },
+];

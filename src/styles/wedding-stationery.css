@@ -1,0 +1,14 @@
+.leo-invitation-card {
+  background-color: var(--porcelain-white);
+  border: 1px solid var(--champagne-silk);
+  box-shadow: 0 18px 40px -28px rgba(57, 44, 62, 0.28);
+  position: relative;
+}
+
+.leo-invitation-card::after {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(216, 195, 161, 0.55);
+  pointer-events: none;
+}

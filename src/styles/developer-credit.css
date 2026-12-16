@@ -1,0 +1,39 @@
+.leo-developer-credit-row {
+  background-color: #1A1320;
+  border-top: 1px solid var(--dark-plum-border);
+  padding: 18px 16px;
+}
+
+.leo-developer-credit-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-size: clamp(0.75rem, 0.7rem + 0.2vw, 0.9375rem);
+  color: #EAE4EC;
+  margin: 0;
+}
+
+.leo-developer-credit-link {
+  font-weight: 700;
+  color: #65D6B1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-decoration: none;
+  transition: filter 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+
+.leo-developer-credit-link:hover {
+  filter: brightness(1.12);
+}
+
+.leo-developer-credit-link:focus-visible {
+  outline: 2px solid #65D6B1;
+  outline-offset: 4px;
+  border-radius: 2px;
+}

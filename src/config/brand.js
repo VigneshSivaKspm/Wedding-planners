@@ -1,0 +1,77 @@
+export const BRAND = {
+  businessName: 'LEO Weddings',
+  shortName: 'LEO',
+  tagline: 'Your Love Story. Our Beautiful Creation.',
+  industry:
+    'Wedding Planning, Luxury Wedding Design, Destination Weddings, Wedding Décor & Bespoke Celebration Coordination',
+  creativeDirection: 'The Wedding Anthology — Love, Art & Timeless Celebrations',
+  officialLogoUrl: 'https://www.legendaryone.in/logo.png',
+  localLogoPath: '/assets/branding/logo.png',
+  developerName: 'Legendary One',
+  developerUrl: 'https://www.legendaryone.in/',
+  demonstrationStatus:
+    'Fictional wedding planning website demonstration. All projects, fees, locations, team profiles, and contact details are illustrative only.',
+  contact: {
+    studioLocation: 'Coimbatore, Tamil Nadu, India',
+    addressNote: 'Full studio address to be provided by the client.',
+    telephonePlaceholder: '+91 XXXXX XXXXX',
+    generalEmail: 'hello@leoweddings.example',
+    planningEmail: 'planning@leoweddings.example',
+    destinationEmail: 'destinations@leoweddings.example',
+    designEmail: 'design@leoweddings.example',
+    hoursWeekday: 'Monday – Saturday: 10:00 AM – 7:00 PM',
+    hoursSunday: 'Sunday: Illustrative appointment-based consultation concept',
+    hoursDisclaimer:
+      'These are fictional office-hour examples, not actual consultation availability.',
+  },
+  socialPlaceholders: [
+    { id: 'instagram', label: 'Instagram', handle: '@leoweddings.demo' },
+    { id: 'facebook', label: 'Facebook', handle: 'LEO Weddings Anthology (Demo)' },
+    { id: 'pinterest', label: 'Pinterest', handle: 'LEO Weddings Lookbook (Demo)' },
+    { id: 'youtube', label: 'YouTube', handle: 'LEO Weddings Films (Demo)' },
+  ],
+  navigation: [
+    { id: 'our-story', label: 'Our Story', href: '#our-story' },
+    {
+      id: 'services',
+      label: 'Services',
+      href: '#planning-services',
+      dropdown: [
+        { label: 'Complete Wedding Planning', href: '#planning-services' },
+        { label: 'Wedding Design and Styling', href: '#planning-services' },
+        { label: 'Venue Coordination', href: '#venue-explorer' },
+        { label: 'Wedding Décor', href: '#floral-decor' },
+        { label: 'Vendor Coordination', href: '#planning-services' },
+        { label: 'Guest Hospitality', href: '#guest-hospitality' },
+        { label: 'Wedding Day Coordination', href: '#wedding-day' },
+      ],
+    },
+    {
+      id: 'weddings',
+      label: 'Weddings',
+      href: '#portfolio',
+      dropdown: [
+        { label: 'Traditional South Indian Weddings', href: '#traditional-weddings' },
+        { label: 'Luxury Weddings', href: '#luxury-weddings' },
+        { label: 'Royal Heritage Weddings', href: '#luxury-weddings' },
+        { label: 'Destination Weddings', href: '#destination-weddings' },
+        { label: 'Intimate Weddings', href: '#intimate-weddings' },
+        { label: 'Contemporary Weddings', href: '#intimate-weddings' },
+      ],
+    },
+    {
+      id: 'design-studio',
+      label: 'Design Studio',
+      href: '#moodboard-studio',
+      dropdown: [
+        { label: 'Wedding Theme Lookbook', href: '#theme-lookbook' },
+        { label: 'Wedding Moodboard Studio', href: '#moodboard-studio' },
+        { label: 'Mandap and Stage Designs', href: '#stage-mandap' },
+        { label: 'Floral Styling', href: '#floral-decor' },
+        { label: 'Wedding Invitations', href: '#stationery' },
+      ],
+    },
+    { id: 'portfolio', label: 'Portfolio', href: '#portfolio' },
+    { id: 'journal', label: 'Journal', href: '#journal' },
+  ],
+};

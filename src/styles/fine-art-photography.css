@@ -1,0 +1,24 @@
+.leo-arch-frame {
+  border-radius: 9999px 9999px 4px 4px;
+  overflow: hidden;
+}
+
+.leo-photo-frame {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--warm-sand);
+}
+
+.leo-photo-frame img {
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.leo-photo-frame:hover img {
+  transform: scale(1.035);
+}
+
+.leo-editorial-mat {
+  padding: 12px;
+  background-color: var(--porcelain-white);
+  border: 1px solid var(--pearl-border);
+}

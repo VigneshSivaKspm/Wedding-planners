@@ -1,0 +1,23 @@
+.leo-moodboard-board {
+  background-color: var(--porcelain-white);
+  background-image: linear-gradient(
+      to right,
+      rgba(222, 214, 218, 0.3) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(222, 214, 218, 0.3) 1px, transparent 1px);
+  background-size: 32px 32px;
+  border: 1px solid var(--pearl-border);
+}
+
+.leo-moodboard-fade {
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.leo-swatch-chip {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.leo-swatch-chip:hover {
+  transform: translateY(-2px);
+}

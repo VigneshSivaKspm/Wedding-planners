@@ -1,0 +1,88 @@
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.leo-hero-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.875rem, 6.8vw, 7.25rem);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  font-weight: 500;
+}
+
+.leo-section-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.4vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.leo-secondary-h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.625rem, 2.5vw, 2.875rem);
+  line-height: 1.14;
+  letter-spacing: -0.012em;
+  font-weight: 500;
+}
+
+.leo-portfolio-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.625rem, 2.2vw, 2.5rem);
+  line-height: 1.16;
+  font-weight: 500;
+}
+
+.leo-service-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.3125rem, 1.6vw, 1.875rem);
+  line-height: 1.24;
+  font-weight: 500;
+}
+
+.leo-package-price {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3vw, 3.375rem);
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.leo-script-accent {
+  font-family: var(--font-script);
+  font-size: clamp(1.625rem, 2.5vw, 2.75rem);
+  line-height: 1.2;
+}
+
+.leo-chapter-label {
+  font-family: var(--font-body);
+  font-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.875rem);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.leo-editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid currentColor;
+  transition: opacity 0.25s ease, gap 0.25s ease;
+}
+
+.leo-editorial-link:hover {
+  gap: 0.7rem;
+}

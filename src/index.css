@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "./styles/globals.css";
+@import "./styles/wedding-editorial.css";
+@import "./styles/anthology-layouts.css";
+@import "./styles/fine-art-photography.css";
+@import "./styles/botanical-elements.css";
+@import "./styles/moodboard-studio.css";
+@import "./styles/wedding-stationery.css";
+@import "./styles/bilingual-typography.css";
+@import "./styles/animations.css";
+@import "./styles/developer-credit.css";
